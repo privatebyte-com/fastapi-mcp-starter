@@ -1,0 +1,9 @@
+[project]
+name = "fastapi-mcp-starter"
+version = "0.1.0"
+description = "Authenticated FastAPI 0.169+ native MCP server starter kit for Linux VPS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard,mcp]>=0.169.1",
+]
